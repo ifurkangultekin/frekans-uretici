@@ -1,6 +1,6 @@
-# Frekans üreteci
+# Frekans üretici
 
-Tarayıcıda çalışan ton / frekans üreteci (iPhone Safari dahil). Tek dosya: `index.html`, kurulum gerektirmez.
+Tarayıcıda çalışan ton / frekans üretici (iPhone Safari dahil). Tek dosya: `index.html`, kurulum gerektirmez.
 
 - 1 Hz – 22 kHz arası istenen frekans (logaritmik kaydırıcı, ±0,1 / ±1 / ±10 Hz, oktav, tam değer girişi)
 - Sinüs, kare, testere, üçgen dalga
